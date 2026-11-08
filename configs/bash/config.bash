@@ -53,7 +53,6 @@ aliases=(
 plugins=(
 	git
 	tmux
-	tmux-autoattach
 	sudo
 	pyenv
 	progress
