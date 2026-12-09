@@ -4,6 +4,10 @@
 
 local map = vim.keymap.set
 
+map("i", "<M-a>", function()
+  vim.lsp.inline_completion.get()
+end, { desc = "Accept Copilot Inline Suggestion" })
+
 -- Quitar mover líneas con Alt-j/k (en normal los reutiliza herdr-splits para redimensionar)
 for _, mode in ipairs({ "i", "v" }) do
   for _, lhs in ipairs({ "<A-j>", "<A-k>" }) do
