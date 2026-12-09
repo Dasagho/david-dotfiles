@@ -1,16 +1,16 @@
-vim.g.mapleader = " "
-vim.g.maplocalleader = " "
+-- Options are automatically loaded before lazy.nvim startup
+-- Default options that are always set: https://github.com/LazyVim/LazyVim/blob/main/lua/lazyvim/config/options.lua
+-- Add any additional options here
 
-vim.opt.number = true
-vim.opt.relativenumber = true
-vim.opt.mouse = "a"
-vim.opt.ignorecase = true
-vim.opt.smartcase = true
-vim.opt.signcolumn = "yes"
-vim.opt.termguicolors = true
-vim.opt.undofile = true
-vim.opt.updatetime = 250
-vim.opt.timeoutlen = 400
-vim.opt.expandtab = true
-vim.opt.shiftwidth = 2
-vim.opt.tabstop = 2
+vim.g.autoformat = false -- formatear sólo con <leader>cf
+vim.g.snacks_animate = false -- sin animaciones de snacks
+
+vim.opt.statuscolumn = ""
+vim.opt.signcolumn = "yes:2" -- Diagnóstico y cambio de Git en la misma línea.
+
+vim.opt.foldmethod = "manual"
+vim.opt.foldexpr = "0"
+vim.opt.foldcolumn = "0"
+vim.opt.foldenable = false
+
+vim.opt.clipboard = "" -- Sólo las teclas explícitas usan el portapapeles del sistema.
